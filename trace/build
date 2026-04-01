@@ -1,0 +1,3 @@
+#!/bin/sh
+
+/usr/lpp/IBM/cyp/v3r13/pyz/bin/python ./trace/trace.py --filter "SJ "

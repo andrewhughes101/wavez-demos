@@ -1,0 +1,4 @@
+{
+    "grub.sshHost": "hughea_mvs28",
+    "grub.buildCommand": "./trace/build"
+}
