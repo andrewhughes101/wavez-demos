@@ -1,0 +1,9 @@
+- name: Start a CICS region
+  hosts: all
+  gather_facts: false
+  environment: "{{ environment_vars }}"
+
+  tasks:
+    - name: Start our region
+      ibm.ibm_zos_core.zos_job_submit:
+        src: "HUGHEA.REGIONS.IYK2ZPZ1.DFHSTART"

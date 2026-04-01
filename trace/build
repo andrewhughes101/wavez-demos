@@ -1,3 +1,6 @@
-#!/bin/sh
+#!/u/hughea/zopen/usr/local/bin/bash
 
-/usr/lpp/IBM/cyp/v3r13/pyz/bin/python ./trace/trace.py --filter "SJ "
+
+echo "HELLO WWORLD!"
+
+python ./trace/trace.py --filter "SJ "

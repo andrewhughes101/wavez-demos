@@ -1,0 +1,9 @@
+- name: Stop a CICS region
+  hosts: all
+  gather_facts: false
+  environment: "{{ environment_vars }}"
+
+  tasks:
+    - name: Stop our region
+      ibm.ibm_zos_cics.stop_region:
+        job_name: "IYK2ZPZ1"
